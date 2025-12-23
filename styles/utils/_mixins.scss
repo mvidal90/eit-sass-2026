@@ -1,0 +1,22 @@
+
+@mixin align-items ($align, $direction, $gap) {
+    display: flex;
+    align-items: $align;
+    flex-direction: $direction;
+    @if $gap != 0 {
+        gap: $gap;
+    }
+}
+
+@mixin responde-to ($resulution) {
+    @if $resulution == mobile {
+        @media (max-width: 860px) {
+            @content;
+        }
+    }
+    @if $resulution == desktop {
+        @media (min-width: 860px) {
+            @content;
+        }
+    }
+}

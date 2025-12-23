@@ -1,0 +1,29 @@
+
+$primary-color: #83c5be;
+$primary-dark-color: #006d77;
+$primary-light-color: #edf6f9;
+
+$secondary-color: #e29578;
+$secondary-dark-color: #ca6541;
+$secondary-light-color: #ffddd2;
+
+$dark-font-color: #111;
+$light-font-color: #eee;
+
+$header-height: 4.5rem;
+$footer-height: 2.25rem;
+
+$spacings: (
+    m: margin,
+    mt: margin-top,
+    mb: margin-bottom,
+    ml: margin-left,
+    mr: margin-right,
+    p: padding,
+    pt: padding-top,
+    pb: padding-bottom,
+    pl: padding-left,
+    pr: padding-right,
+);
+
+$grid-columns: 12

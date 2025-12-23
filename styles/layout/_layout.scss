@@ -1,0 +1,14 @@
+
+.layout__container {
+    background-color: $primary-light-color;
+    min-height: calc(100vh - $header-height - $footer-height);
+    margin-top: $header-height;
+    margin-bottom: $footer-height;
+    padding-top: 1.5rem;
+    @include responde-to (mobile) {
+        @include align-items(center, column, 1rem)
+    }
+    @include responde-to (desktop) {
+        @include align-items(start, row, 1rem)
+    }
+}
